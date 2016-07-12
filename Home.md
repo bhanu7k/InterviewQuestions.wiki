@@ -6,7 +6,7 @@
 
 4. How ssl handshake works?
 
-5. How do take performance statistics of your C binary?
+5. How do you take performance statistics of your C binary?
 
 6. Tell me about tcpdump,GDB,strace,valgrind and write commands for various requirements.
 
