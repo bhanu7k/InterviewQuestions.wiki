@@ -18,6 +18,6 @@
 
 10. Why can't we modify the string in following situation?
 
-    char a[10] = "bhanu";
+    char *p = "bhanu";
 
 
